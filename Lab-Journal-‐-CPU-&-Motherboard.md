@@ -1,0 +1,1 @@
+i liked this lab a lot it was easy to follow and understand it was hard to find the CPU specs of an Iphone but the rest of the lab was easy and enjoyable.
