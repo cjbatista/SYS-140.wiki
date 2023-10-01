@@ -1,0 +1,13 @@
+In Chapter 12, Computer Design and Troubleshooting Review, one of the main points of this chapter is learning about computer components and the components best suited for a specific computer based on what the computer is being used for. The other main point being how to design and create a computer with those specific components, how to create and build subsystems, storage systems, basic troubleshooting procedures, and how to deal with them. 
+key terms
+Virtualization Workstations - for a client device connecting to a virtual machine (VM) that hosts desktops and applications. These virtual machines work on top of hypervisor software that lies on a single powerful hardware
+
+Thick Client Workstations - Also referred to as desktop, fat, or heavy client, thick clients are systems that connect to servers even without a network.
+
+Industrial Computers - industrial PCs are built and designed to withstand extreme environmental conditions, from extreme temperatures to shock and vibration exposures
+Mobile Computers -  mobile device, such as a laptop computer, tablet or smartphone, and a wireless network connection based on Wi-Fi or cellular wireless technology
+
+
+Add a second paragraph per section reflecting on the content. Some possible approaches for these paragraphs are:
+The ideas presented in this chapter are very helpful and useful in the field of computers. not only are you learning how to deal with computers and their understanding and function of them, but you also learn how to deal with and understand customers. this is very important in this field due to people coming to you already frustrated with their computers and wanting you to help them. along with customers, this chapter is a good breakdown of what parts of a computer go where based on what the computer is being used for, whether it is for gaming, writing, class, or work. the reader needs to understand the computer just as well as a customer. I have yet to be in the work field and have not dealt with many frustrated people, but I have been the one frustrated and understand the difficulty of having an un-functioning computer and understand the customer's frustration when something breaks and you have to pay for the repairs.
+I would recommend this chapter to others due to it being helpful to understand and know some of the things in the text, such as the different uses of computers and what specific parts are in a specific computer. like how a gaming PC has a different processor than a regular work one. it is god to know how to deal with a specific situation based off of the specific computer.
