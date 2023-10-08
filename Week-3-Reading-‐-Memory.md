@@ -3,6 +3,8 @@ Memory Overview - Determining memory requirements based on operating system, app
 Planning A Memory Installation - Determine which chip capacities can be used for the system, Determine how much memory is needed, 
 Windows Disk Caching, Determine the capacity of the chips that go in each bank by drawing a diagram of the system.
 
+Windows Disk Caching - is a method of using hard drive space as if it were RAM. Virtual memory allows the operating system to run larger applications and manage multiple applications that are loaded simultaneously. 
+
 Monitoring Memory Usage In Windows - The monitoring of memory in a Windows computer is important because the amount of hard drive space used is dynamic. meaning it increases or decreases as needed depending on the action taking place.
 
 Flash Memory - is a type of nonvolatile, solid-state memory that holds data even when the computer power is off.
