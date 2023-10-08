@@ -68,3 +68,8 @@ Use one specific example of a specification and explain why it makes the Celeron
 1. The Intel® Xeon® Gold 6418H Processor has 24 cores compared to the Intel® Celeron® Processor 7305L that only has 5 
 
 2.  Intel® Celeron® Processor 7305L only has a 8 MB Intel® Smart Cache while the Intel® Xeon® Gold 6418H Processor has 60 MB
+
+
+in this lab, we examine and work with the CPU and how the usage impacts the CPU. We do this to get a better understanding of how a CPU and motherboard work together and the features they hold. our first step was to examine the processor on our desktop, which allows us to see the CPU and its actions in real time. next, we test out the utilization of the CPU by using a stress test we also mess with the threads of a CPU.
+
+this lab was very fun and interesting to do because of the way we got to see the CPU functions and how certain actions affect the CPU. We also learned the importance of the CPU, and when a CPU is stressed and tested, the slower the functionality of a PC becomes. The CPU is the brain of a computer, and without a CPU, we could not run programs on a computer. so we need to know the process input, store data, and output results because to many outputs can cause the brain to malfunction. 
