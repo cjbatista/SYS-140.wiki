@@ -1,0 +1,9 @@
+This chapter covers networking essentials, including practical skills and theoretical knowledge necessary for network technicians and individuals preparing for the CompTIA A+ exam. Networks facilitate file sharing, email communication, internet browsing, printer sharing, and application access. Server-based networks are common in businesses, whereas workgroup and HomeGroup networks are prevalent in homes and small businesses.
+The graphs throughout the chapter were very helpful in understanding how networking works and what it is as well as the text. 
+
+
+embedded system - An embedded system is a computer with a specific function within a larger system.
+
+ legacy system - A legacy system is an outdated computer system or piece of network equipment that needs to be replaced or updated with something new but is commonly kept because it might cost too much to replace it, it is used with a particular system that can’t be replaced, or it provides functionality that will not be needed too much longer
+
+The ideas presented throughout the test are important because, as someone who is working with networks a lot, it is good to know what networks are and how they work. you have to be able to explain what a network is. Networks are defined as two or more devices capable of communication and resource sharing. you also have to be able to give an explanation of various types of networks, including server-based networks, workgroups, and Microsoft HomeGroups. and know the differences between server-based networks and workgroup networks in terms of security, cost, and management. need to understand how networks operate to identify potential vulnerabilities and attack vectors. Knowing how data travels across networks helps in comprehending the ways attackers can exploit these pathways. I would recommend this text to others because networking knowledge is the backbone of cybersecurity, and it helps protect organizations from a wide range of cyber threats.
