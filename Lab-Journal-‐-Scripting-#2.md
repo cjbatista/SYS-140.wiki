@@ -1,0 +1,3 @@
+in this lab we used installed kali onto out victual machines and tested out scripts to use. we used a command called Bash witch is the default shell for most varieties of Linux. Each bash script starts with what is called a “shebang” and the path to the shell that you want the script to use. we went into our Nano text editor and put in scripts to execute. we also did a python code to translate pig latin and enter any word and it would translate. 
+
+this was a very fun lab it was easy for me to follow and all the steps were clear I had some mistakes but I fixed them and it was enjoyable.
