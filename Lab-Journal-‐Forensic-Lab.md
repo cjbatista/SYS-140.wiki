@@ -1,0 +1,3 @@
+in this lab we went into kali and downloaded forensic images and decoded them and reveled what they were. witch is A forensic image is a bit-by-bit, sector-by-sector direct copy of a physical storage device, including all files, folders and unallocated, free and slack space. we looked at and recovered these forensic images by changes the file itself. extracting and analyzing the information stored in the image file. 
+
+i thought that this lab was interesting to know and i believe it is slightly harder than our previous labs but idid enjoy this one and seeing the original file witch was cool. i enjoyed seeing how files work and learning about forensic imageing.
