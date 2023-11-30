@@ -1,13 +1,14 @@
-Research and answer the following questions. Please save your answers to your journal and share the link. 1 paragraph minimum for each question. 
-
 1. What is Client-Server architecture?
-Client-server architecture is a computing model that defines the relationship between two types of entities: clients and servers. In this architecture, a server is a centralized system that provides services or resources, and clients are systems or devices that request and use those services. This model is commonly used in network-based applications. The communication between clients and servers typically follows a request-response model, where the client sends a request to the server, and the server processes the request and sends a response back to the client. This interaction goes through an internet network.
+Client-server architecture is a computing model where client and server devices collaborate to perform tasks and share resources. This model is fundamental to many network-based applications and services. 
+
 2. Where does PHP and ASP code gets executed? Can you access to code from these programming languages from your web browser?
-PHP and ASP (Active Server Pages) are server-side scripting languages, which means that their code is executed on the server, not on the client's machine (web browser). This is a security measure to protect sensitive information and server-side logic. When you view the source of a webpage in your browser, you will see the HTML, CSS, and JavaScript that the browser received, but not the server-side code. Server-side code is processed on the server before sending the output to the client.
+PHP (Hypertext Preprocessor) and ASP (Active Server Pages) are server-side scripting languages. This means that the code written in PHP or ASP is executed on the server, not on the client's machine (web browser).
+
 3.  Where does JavaScript code gets executed? Can you access to code from this programming language from your web browser?
-Yes, JavaScript code is typically executed in web browsers. Web browsers have built-in JavaScript engines that interpret and execute JavaScript code. The most common JavaScript engine is V8, which is developed by Google and used in the Chrome browser.
+you can view the JavaScript code in your browser, you are seeing the code that is sent to your device for execution. JavaScript code is executed on the client side, specifically in the web browser. JavaScript code is downloaded along with the HTML, CSS, and other resources.
 
 4. What is client-side storage? What is the difference between cookies and IndexedDB?
-Client-side storage refers to the storage of data on the user's device (client) rather than on the server. This allows web applications to store and retrieve information locally, improving performance and enabling offline functionality. Two common mechanisms for client-side storage are cookies and IndexedDB.
-
-
+web browsers to store data locally on the user's device (client) rather than on the server. This allows websites and web applications to store and retrieve information on the user's device, providing a more seamless and responsive user experience. Cookies are small pieces of data stored on the user's device by the web browser. They have been a traditional mechanism for client-side storage.
+Cookies have a limited size (usually a few kilobytes) and are sent with every HTTP request to the same domain, which can impact performance.
+IndexedDB is a low-level API for storing large amounts of structured data on the client side. It provides a more powerful and flexible storage solution compared to cookies.
+Unlike cookies, IndexedDB is not sent with every HTTP request, reducing the impact on performance.
